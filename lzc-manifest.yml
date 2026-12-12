@@ -9,8 +9,8 @@ application:
       backend: http://stash-ai:5173/
 services:
   stash-ai:
-    # upstream: docker.io/savewithstash/stash:1.0.1
-    image: docker.1ms.run/savewithstash/stash:1.0.1
+    # upstream: docker.io/savewithstash/stash:1.1.0
+    image: docker.1ms.run/savewithstash/stash:1.1.0
     binds:
       # 笔记/上传 + 模型权重（首启后台下载约 1.3GB）
       - /lzcapp/var/stash-ai/data:/app/data

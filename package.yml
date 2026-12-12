@@ -1,5 +1,5 @@
 package: community.lazycat.app.stash-ai
-version: 1.0.1
+version: 1.1.0
 name: Stash AI
 description: "Self-hosted AI notes: hoard everything, find anything (on-device AI)"
 min_os_version: 1.5.0
